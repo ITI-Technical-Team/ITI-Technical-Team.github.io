@@ -25,7 +25,11 @@ code style.css
 - Under the header, a `<div class="card">` with one `<p>`
 
 style.css — the bar  
-- Group once: h1, a { font-family: Arial, sans-serif; }
+- Group once:
+
+  ```css
+  h1, a { font-family: Arial, sans-serif; }
+  ```
 - Direct child: .bar > h1 sets color
 - nav a : display: inline-block and text-decoration: none
 
@@ -46,13 +50,15 @@ underline (Contact is shown in the hover state). The card is narrower than the p
 
 ## Test Your Code
 
-From the `site-header` directory, run:
+Open `index.html` in your browser. The card should sit in the horizontal center. Hover a link to see the color and underline change. From the `site-header` directory, run:
 
 ```bash
 check50 iti-technical-team/problemset/pset/lec/13/site-header
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `site-header` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/13/site-header

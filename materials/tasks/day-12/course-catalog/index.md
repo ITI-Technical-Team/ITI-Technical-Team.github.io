@@ -39,6 +39,8 @@ check50 iti-technical-team/problemset/pset/lec/12/course-catalog
 
 ## Submit Your Code
 
+Make sure you are in the `course-catalog` directory, then run:
+
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/12/course-catalog
 ```

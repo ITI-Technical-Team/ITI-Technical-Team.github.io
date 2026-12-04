@@ -40,13 +40,16 @@ Write a JavaScript program in handle-cleaner.js that:
 
 ## Example
 
-Running the script with the given raw value should output:  
+Running the script with the given raw value should output:
+
+```text
 16
-true  
-true  
-@omar_hassan.dev  
-@omar_hassan  
+true
+true
+@omar_hassan.dev
+@omar_hassan
 dev
+```
 
 `cleaned.slice(0, cleaned.indexOf("."))` yields `@Omar_Hassan`. Slicing the lowercased string yields `@omar_hassan`.
 
@@ -59,6 +62,8 @@ check50 iti-technical-team/problemset/pset/lec/14/handle-cleaner
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `handle-cleaner` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/14/handle-cleaner

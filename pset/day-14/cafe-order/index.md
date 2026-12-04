@@ -9,16 +9,19 @@ title: "Cafe Order Desk"
 Build a small cafe page that asks the customer for an order, picks a drink price with switch , calculates  
 the bill, and shows the result with alert .  
 
-- New tools for this lab
-- prompt("...") opens a box, asks a question, and always returns a string.
+## Background
 
-- alert("...") shows a popup message to the user.
+### New tools for this lab
 
-- Because prompt returns text, convert quantity with Number(...) before you multiply.
+`prompt("...")` opens a box, asks a question, and always returns a string. `alert("...")` shows a popup message to the user.
 
-- let name = prompt("Enter your name:");
-- let qty = Number(prompt("Enter quantity:"));
-- alert("Order ready");
+Because `prompt` returns text, convert quantity with `Number(...)` before you multiply.
+
+```js
+let name = prompt("Enter your name:");
+let qty = Number(prompt("Enter quantity:"));
+alert("Order ready");
+```
 
 ## Problem Setup
 
@@ -40,7 +43,7 @@ Create a Cafe Order Desk page in index.html that takes an order from the user an
 ## HTML Structure
 
 - A page title of Cafe Order Desk
-- A heading `<h1>`Cafe Order Desk`</h1>`
+- A heading `<h1>Cafe Order Desk</h1>`
 
 - A `<script>` tag containing your JavaScript logic
 
@@ -55,15 +58,14 @@ When the page loads, your script must:
 
 4. Clean the drink text with trim() and toLowerCase() before you compare it
 5. Use a switch on the cleaned drink name to set the unit price:
-- latte → unit price 55
-- tea → unit price 25
-- juice → unit price 35
-- default → unit price 0 (invalid drink)
+   - latte → unit price 55
+   - tea → unit price 25
+   - juice → unit price 35
+   - default → unit price 0 (invalid drink)
 
 6. Calculate total = unitPrice * quantity
 7. If the drink was invalid, show an alert that says exactly: Unknown drink
-8. If the drink was valid, show one alert that includes: customer name, drink, quantity, unit price, and
-- total
+8. If the drink was valid, show one alert that includes: customer name, drink, quantity, unit price, and total
 
 ## CSS Styling
 
@@ -98,6 +100,8 @@ check50 iti-technical-team/problemset/pset/14/cafe-order
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `cafe-order` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/14/cafe-order

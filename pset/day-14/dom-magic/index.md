@@ -9,20 +9,31 @@ title: "Student Grade Calculator"
 Build a page that asks for a student name and three grades, calculates total and average, then shows  
 Pass or Fail.  
 
-- Convert prompt inputs to numbers
-- prompt() always returns a string. Convert before you add:
+## Background
 
-- let grade1 = Number(prompt("Enter grade for Subject 1:"));
+### Convert prompt inputs to numbers
 
-- Pass or Fail
-- Use if / else or a ternary. Average 50 or more means Pass:
+`prompt()` always returns a string. Convert before you add:
 
-- let result = average >= 50 ? "Pass" : "Fail";
+```js
+let grade1 = Number(prompt("Enter grade for Subject 1:"));
+```
 
-- Two decimal places
-- Format the average with .toFixed(2) before you show it:
+### Pass or Fail
 
-- let averageText = average.toFixed(2);
+Use `if / else` or a ternary. Average 50 or more means Pass:
+
+```js
+let result = average >= 50 ? "Pass" : "Fail";
+```
+
+### Two decimal places
+
+Format the average with `.toFixed(2)` before you show it:
+
+```js
+let averageText = average.toFixed(2);
+```
 
 ## Problem Setup
 
@@ -44,7 +55,7 @@ Create a Student Grade Calculator page in index.html .
 ## HTML Structure
 
 - A page title of Student Grade Calculator
-- A heading `<h1>`Student Grade Calculator`</h1>`
+- A heading `<h1>Student Grade Calculator</h1>`
 - A `<script>` tag containing your JavaScript logic
 
 ## JavaScript Logic
@@ -56,15 +67,15 @@ When the page loads, your script must:
 3. Calculate the total = grade1 + grade2 + grade3
 4. Calculate the average = total / 3
 5. Decide Pass or Fail:
-- Average >= 50 → Pass
-- Average < 50 → Fail
+   - Average >= 50 → Pass
+   - Average < 50 → Fail
 
 6. Show one alert() (you may also use console.log() ) that includes:
-- Student’s name
-- The 3 grades
-- Total score
-- Average score with 2 decimal places
-- Final result (Pass or Fail)
+   - Student’s name
+   - The 3 grades
+   - Total score
+   - Average score with 2 decimal places
+   - Final result (Pass or Fail)
 
 ## CSS Styling
 
@@ -72,8 +83,7 @@ When the page loads, your script must:
 - Style the heading with a custom color (e.g. darkred)
 - Set a custom font family (e.g. Arial) and background color on the body
 
-- Tip: If you forget Number(...) , grades stay as strings and "80" + "70" + "90" becomes
-- "807090" instead of 240.
+> **Tip:** If you forget `Number(...)`, grades stay as strings and `"80" + "70" + "90"` becomes `"807090"` instead of 240.
 
 ## Example
 
@@ -106,6 +116,8 @@ check50 iti-technical-team/problemset/pset/14/dom-magic
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `dom-magic` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/14/dom-magic

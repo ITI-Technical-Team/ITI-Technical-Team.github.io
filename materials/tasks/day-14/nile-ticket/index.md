@@ -56,6 +56,8 @@ check50 iti-technical-team/problemset/pset/lec/14/nile-ticket
 
 ## Submit Your Code
 
+Make sure you are in the `nile-ticket` directory, then run:
+
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/14/nile-ticket
 ```

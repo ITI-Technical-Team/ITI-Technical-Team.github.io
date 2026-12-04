@@ -24,21 +24,19 @@ code style.css
 
 - Link the stylesheet: `<link rel="stylesheet" href="style.css">`
 - A `<form class="contact">` that contains:
-- A `<label>` and an `<input type="text">` for Name
-- A `<label>` and an `<input type="email">` for Email
-- A `<label>` and a `<textarea>` for Message
-- A `<button type="submit">` with the text Send
+  - A `<label>` and an `<input type="text">` for Name
+  - A `<label>` and an `<input type="email">` for Email
+  - A `<label>` and a `<textarea>` for Message
+  - A `<button type="submit">` with the text Send
 
-- Connect every label to its field with for on the label and id on the field. The two values
-- must match.
+- Connect every label to its field with `for` on the label and `id` on the field. The two values must match.
 
 style.css  
 - .contact has max-width: 400px and margin: 0 auto
 
 - label has display: block , font-weight: bold , and margin-bottom
 
-- input and textarea have width: 100% , padding , margin-bottom , border , and box-
-- sizing: border-box
+- `input` and `textarea` have `width: 100%`, `padding`, `margin-bottom`, `border`, and `box-sizing: border-box`
 
 - button has a custom background-color , color: white , padding , and border: none
 
@@ -65,6 +63,8 @@ text, and its background changes on hover.
 
 ## Test Your Code
 
+Open `index.html` in your browser. Click each label: the cursor should jump into its field.
+
 From the `contact-form` directory, run:
 
 ```bash
@@ -72,6 +72,8 @@ check50 iti-technical-team/problemset/pset/13/contact-form
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `contact-form` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/13/contact-form

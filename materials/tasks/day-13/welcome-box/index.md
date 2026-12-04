@@ -35,8 +35,7 @@ style.css
 
 - #banner : set width , height , background-color , and a border
 
-- The border can be three properties ( border-width , border-style , border-color ) or the
-- border shorthand.
+> **Tip:** The border can be three properties (`border-width`, `border-style`, `border-color`) or the border shorthand.
 
 ## Expected RESULT
 
@@ -51,13 +50,15 @@ size, a fill, and a border.
 
 ## Test Your Code
 
-From the `welcome-box` directory, run:
+Open `index.html` in your browser. From the `welcome-box` directory, run:
 
 ```bash
 check50 iti-technical-team/problemset/pset/lec/13/welcome-box
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `welcome-box` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/13/welcome-box

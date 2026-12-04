@@ -9,12 +9,17 @@ title: "Workshop Waitlist"
 Build a page that manages a workshop waitlist with array tools and a classic for loop (including  
 break ). Show results in the console.  
 
-Array tools you will use  
-- push / pop / unshift / shift change the list. includes , join , and slice help you read it.
+## Background
 
-- let names = ["Omar", "Sara"];
-- names.push("Ali");
-- console.log(names.join(" | "));
+### Array tools you will use
+
+`push` / `pop` / `unshift` / `shift` change the list. `includes`, `join`, and `slice` help you read it.
+
+```js
+let names = ["Omar", "Sara"];
+names.push("Ali");
+console.log(names.join(" | "));
+```
 
 ## Problem Setup
 
@@ -37,7 +42,7 @@ console.
 ## HTML Structure
 
 - A page title of Workshop Waitlist
-- A heading `<h1>`Workshop Waitlist`</h1>`
+- A heading `<h1>Workshop Waitlist</h1>`
 
 - A `<script>` tag containing your JavaScript logic
 
@@ -92,6 +97,8 @@ check50 iti-technical-team/problemset/pset/15/workshop-waitlist
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `workshop-waitlist` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/15/workshop-waitlist

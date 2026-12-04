@@ -70,6 +70,8 @@ check50 iti-technical-team/problemset/pset/lec/16/lamp-switch
 
 ## Submit Your Code
 
+Make sure you are in the `lamp-switch` directory, then run:
+
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/16/lamp-switch
 ```

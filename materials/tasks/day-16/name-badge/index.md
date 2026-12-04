@@ -69,6 +69,8 @@ check50 iti-technical-team/problemset/pset/lec/16/name-badge
 
 ## Submit Your Code
 
+Make sure you are in the `name-badge` directory, then run:
+
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/16/name-badge
 ```

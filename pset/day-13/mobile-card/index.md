@@ -24,15 +24,14 @@ code style.css
 
 - Link the stylesheet: `<link rel="stylesheet" href="style.css">`
 - One `<div class="card">` only. Inside it, in this order:
-- An `<img>` of a mobile phone, with src and alt . Any image URL is fine.
-- An `<h2>` with the brand name
-- A `<p>` with one sentence describing the phone
-- A `<p class="price">` with a price, such as $499
-- A `<button type="button">` with the text Buy
+  - An `<img>` of a mobile phone, with `src` and `alt`. Any image URL is fine.
+  - An `<h2>` with the brand name
+  - A `<p>` with one sentence describing the phone
+  - A `<p class="price">` with a price, such as $499
+  - A `<button type="button">` with the text Buy
 
 style.css — the card  
-- .card has max-width: 400px , margin: 0 auto , padding , border , border-radius , and
-- background-color
+- `.card` has `max-width: 400px`, `margin: 0 auto`, `padding`, `border`, `border-radius`, and `background-color`
 
 - .card > img has width: 100% and display: block
 
@@ -61,6 +60,8 @@ background changes on hover. The card stays narrow and sits in the horizontal ce
 
 ## Test Your Code
 
+Open `index.html` in your browser.
+
 From the `mobile-card` directory, run:
 
 ```bash
@@ -68,6 +69,8 @@ check50 iti-technical-team/problemset/pset/13/mobile-card
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `mobile-card` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/13/mobile-card

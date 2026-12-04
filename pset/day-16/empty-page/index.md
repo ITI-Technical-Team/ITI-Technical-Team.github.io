@@ -9,13 +9,18 @@ title: "The Empty Page Challenge"
 Build a profile card where the HTML `<body>` is almost empty. Every element and style is created with  
 JavaScript.  
 
-- The rule of this lab
-- Your `<body>` may contain only this:
+## Background
 
-- `<div id="app">``</div>`
-- `<script src="script.js">``</script>`
+### The rule of this lab
 
-- Everything you see on the page must come from script.js .
+Your `<body>` may contain only this:
+
+```html
+<div id="app"></div>
+<script src="script.js"></script>
+```
+
+Everything you see on the page must come from `script.js`.
 
 ## Problem Setup
 
@@ -38,35 +43,31 @@ Create a Profile Card page built with JavaScript, with a working Follow button.
 ## HTML Structure
 
 - A page title of My Profile
-- A `<style>` tag in the `<head>` that defines only one class: .following (for example a green
-- background)
-- The `<body>` contains only `<div id="app">``</div>` and the script tag
+- A `<style>` tag in the `<head>` that defines only one class: .following (for example a green background)
+- The `<body>` contains only `<div id="app"></div>` and the script tag
 
 ## JavaScript Logic
 
 When the page loads, your script must:  
 
-1. Create a card div and style it with JS (width, padding, background color, border radius, text align,
-- font family). Use camelCase style names such as backgroundColor and borderRadius
+1. Create a card div and style it with JS (width, padding, background color, border radius, text align, font family). Use camelCase style names such as backgroundColor and borderRadius
 2. Create an h2 with your name and a p with your track
 
-3. Create a link a with the text View my GitHub. Use setAttribute to set its href and
-- target="_blank"
+3. Create a link a with the text View my GitHub. Use setAttribute to set its `href` and `target="_blank"`
 
 4. Create a Follow button and a p that shows Followers: 120
 
 5. Add the name, track, link, button, and followers line inside the card, then add the card inside #app
 
 6. When the Follow button is clicked:
-- Toggle the class following on the button
+   - Toggle the class following on the button
 
-- If the button now has the class, its text becomes Following and followers become 121
-- Otherwise, its text goes back to Follow and followers go back to 120
+   - If the button now has the class, its text becomes Following and followers become 121
+   - Otherwise, its text goes back to Follow and followers go back to 120
 
 ## CSS Styling
 
-- No CSS file. The only CSS rule allowed is .following in the `<style>` tag. Every other style is written
-- in JavaScript
+- No CSS file. The only CSS rule allowed is .following in the `<style>` tag. Every other style is written in JavaScript
 
 ## Example
 
@@ -95,6 +96,8 @@ check50 iti-technical-team/problemset/pset/16/empty-page
 ```
 
 ## Submit Your Code
+
+Make sure you are in the `empty-page` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/16/empty-page

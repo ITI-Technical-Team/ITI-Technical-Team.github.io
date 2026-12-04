@@ -62,6 +62,8 @@ check50 iti-technical-team/problemset/pset/lec/15/office-queue
 
 ## Submit Your Code
 
+Make sure you are in the `office-queue` directory, then run:
+
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/15/office-queue
 ```

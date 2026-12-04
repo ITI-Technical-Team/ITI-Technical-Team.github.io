@@ -51,6 +51,8 @@ check50 iti-technical-team/problemset/pset/lec/15/pricing-helpers
 
 ## Submit Your Code
 
+Make sure you are in the `pricing-helpers` directory, then run:
+
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/15/pricing-helpers
 ```
