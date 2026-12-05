@@ -1,79 +1,57 @@
 ---
-title: Online Course Registration
+title: "Course Registration Page"
 ---
 
-# Online Course Registration
+# Course Registration Page
 
-## Objective
-Create a simple webpage for an online course registration.
+Create a registration page with a proper semantic layout and a form.  
 
 ## Problem Setup
-- login to [CS50 IDE](https://cs50.dev)
-- write `cd` in the *terminal* to go to the home directory
-- write `mkdir course-registration` to create a folder called `course-registration`
-- write `cd course-registration` to go to the `course-registration` folder
-- write `code index.html` to create a file called `index.html` and open it in the editor
 
-## Requirements
+Open [CS50 IDE](https://cs50.dev) and run:  
 
-### 1. Header
-Create a `<header>` that displays the academy name.
+```bash
+cd
+mkdir course-registration
+cd course-registration
+code index.html
+```
 
-### 2. Navigation
-Create a `<nav>` with the following links:
-- Home
-- Courses
-- Register
+1. Header
 
-### 3. Available Courses Section
-Create a `<section>` that contains a table listing the following course information:
+- A `<header>` containing the academy name using `<h1>`
 
-| Course | Duration |
-| :--- | :--- |
-| HTML | 2 Weeks |
-| CSS | 3 Weeks |
-| JavaScript | 5 Weeks |
+2. Navigation
 
-The table must include:
-- `<thead>`
-- `<tbody>`
-- `<tfoot>`
-- `<tr>`
-- `<th>`
-- `<td>`
+- A `<nav>` with 3 links: Home, Courses, Register
+- Use href="#" for all of them
 
-The table footer (`<tfoot>`) should display: `Total Courses: 3`
+3. Registration Form
 
-### 4. Registration Form
-Create a `<form>` that contains the following fields:
-- Name input
-- Email input
-- Password input
-- Feedback or Goals (`<textarea>`)
-- Department dropdown (`<select>`) with the following options:
-  - Frontend
-  - Backend
-  - Full Stack
-- Submit button
+- A `<main>` containing a `<form>` with:
+  - Name input ( type="text" )
+  - Email input ( type="email" )
+  - Track dropdown `<select>` with the options: Frontend, Backend, Full Stack
+  - A submit button using `<button type="submit">`
+  - Every field must have a `<label>` connected to it using for and id
 
-Each input must have a corresponding `<label>`.
+4. Footer
 
-### 5. Footer
-Create a `<footer>` with a copyright message.
+- A `<footer>` with a paragraph: Copyright 2026 followed by your name
 
----
+> **Tip:** Click each label text. The cursor should jump into its field.
 
-## How to Test
-To test your page manually, open `index.html` in your browser.
+## Test Your Code
 
-To test your code automatically with `check50`, run:
+Open `index.html` in your browser. From the `course-registration` directory, run:
 
 ```bash
 check50 iti-technical-team/problemset/pset/lec/12/course-registration
 ```
 
 ## Submit Your Code
-Make sure you are in the `course-registration` directory, then run the following command:
+
+Make sure you are in the `course-registration` directory, then run:
 
 ```bash
 submit50 iti-technical-team/problemset/pset/lec/12/course-registration

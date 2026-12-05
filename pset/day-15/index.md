@@ -4,6 +4,7 @@ title: "Day 15 – JavaScript II"
 
 # Day 15 – JavaScript II
 
-* [Company Info Viewer]({{ "/pset/day-15/student-object" | relative_url }})
-* [Fruit Manager]({{ "/pset/day-15/array-manager" | relative_url }})
-* [DOM Paragraph Editor]({{ "/pset/day-15/dom-builder" | relative_url }})
+
+* [Workshop Waitlist]({{ "/pset/day-15/workshop-waitlist" | relative_url }})
+* [Grade Toolkit]({{ "/pset/day-15/grade-toolkit" | relative_url }})
+* [Course Shelf]({{ "/pset/day-15/course-shelf" | relative_url }})

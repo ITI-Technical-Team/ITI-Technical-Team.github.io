@@ -317,18 +317,18 @@ Here you can find the lecture-specific tasks and practice exercises for each day
     <div class="collapse w-100 task-list-container mt-3" id="collapse-day-12">
       <ul class="list-unstyled mb-0">
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-12/personal-profile' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Personal Profile Webpage
+          <a href="{{ '/materials/tasks/day-12/about-me' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: About Me Card
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="{{ '/materials/tasks/day-12/course-catalog' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Course Catalog
           </a>
         </li>
         <li class="mb-2">
           <a href="{{ '/materials/tasks/day-12/course-registration' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Online Course Registration
-          </a>
-        </li>
-        <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-12/portfolio-website' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: My Portfolio Website
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Course Registration Page
           </a>
         </li>
       </ul>
@@ -348,18 +348,18 @@ Here you can find the lecture-specific tasks and practice exercises for each day
     <div class="collapse w-100 task-list-container mt-3" id="collapse-day-13">
       <ul class="list-unstyled mb-0">
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-13/favorite-hobby' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Favorite Hobby
+          <a href="{{ '/materials/tasks/day-13/welcome-box' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Welcome Box
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-13/student-profile' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Student Profile Card
+          <a href="{{ '/materials/tasks/day-13/daily-quote' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Daily Quote
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-13/portfolio-homepage' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Personal Portfolio Homepage
+          <a href="{{ '/materials/tasks/day-13/site-header' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Site Header
           </a>
         </li>
       </ul>
@@ -379,18 +379,18 @@ Here you can find the lecture-specific tasks and practice exercises for each day
     <div class="collapse w-100 task-list-container mt-3" id="collapse-day-14">
       <ul class="list-unstyled mb-0">
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-14/personal-info' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Personal Information
+          <a href="{{ '/materials/tasks/day-14/nile-ticket' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Nile Screen Ticket
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-14/grade-checker' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Grade Checker
+          <a href="{{ '/materials/tasks/day-14/handle-cleaner' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Handle Cleaner
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-14/favorite-day' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Favorite Day
+          <a href="{{ '/materials/tasks/day-14/lab-door' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Lab Door
           </a>
         </li>
       </ul>
@@ -410,18 +410,18 @@ Here you can find the lecture-specific tasks and practice exercises for each day
     <div class="collapse w-100 task-list-container mt-3" id="collapse-day-15">
       <ul class="list-unstyled mb-0">
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-15/student-details' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Student Details
+          <a href="{{ '/materials/tasks/day-15/office-queue' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Office Hour Queue
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-15/favorite-movies' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Favorite Movies
+          <a href="{{ '/materials/tasks/day-15/quiz-review' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Quiz Review Pass
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-15/string-methods' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: String Methods
+          <a href="{{ '/materials/tasks/day-15/pricing-helpers' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Pricing Helpers
           </a>
         </li>
       </ul>
@@ -441,18 +441,18 @@ Here you can find the lecture-specific tasks and practice exercises for each day
     <div class="collapse w-100 task-list-container mt-3" id="collapse-day-16">
       <ul class="list-unstyled mb-0">
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-16/change-heading' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Change Heading Text
+          <a href="{{ '/materials/tasks/day-16/lamp-switch' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 1: Lamp Switch
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-16/change-paragraphs' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Change Multiple Paragraphs
+          <a href="{{ '/materials/tasks/day-16/name-badge' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 2: Live Name Badge
           </a>
         </li>
         <li class="mb-2">
-          <a href="{{ '/materials/tasks/day-16/event-practice' | relative_url }}" class="task-link">
-            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Event Practice
+          <a href="{{ '/materials/tasks/day-16/remember-me' | relative_url }}" class="task-link">
+            <i class="fas fa-tasks me-2" style="color: #3498db;"></i>Task 3: Remember Me
           </a>
         </li>
       </ul>

@@ -4,6 +4,7 @@ title: "Day 13 – CSS"
 
 # Day 13 – CSS
 
-* [Card Layout]({{ "/pset/day-13/style-me" | relative_url }})
-* [Navigation Bar]({{ "/pset/day-13/box-model-card" | relative_url }})
-* [Simple Contact Form]({{ "/pset/day-13/navbar-style" | relative_url }})
+
+* [Mobile Card]({{ "/pset/day-13/mobile-card" | relative_url }})
+* [Navigation Bar]({{ "/pset/day-13/navbar" | relative_url }})
+* [Contact Form]({{ "/pset/day-13/contact-form" | relative_url }})

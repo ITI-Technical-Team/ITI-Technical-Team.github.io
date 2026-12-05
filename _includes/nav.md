@@ -86,17 +86,17 @@
 <details markdown="1">
 <summary><strong>Day 13 – CSS</strong></summary>
 
-- [Card Layout]({{ "/pset/day-13/style-me" | relative_url }})
-- [Navigation Bar]({{ "/pset/day-13/box-model-card" | relative_url }})
-- [Simple Contact Form]({{ "/pset/day-13/navbar-style" | relative_url }})
+- [Mobile Card]({{ "/pset/day-13/mobile-card" | relative_url }})
+- [Navigation Bar]({{ "/pset/day-13/navbar" | relative_url }})
+- [Contact Form]({{ "/pset/day-13/contact-form" | relative_url }})
 
 </details>
 
 <details markdown="1">
 <summary><strong>Day 14 – JavaScript I</strong></summary>
 
-- [Age Category Checker]({{ "/pset/day-14/js-basics" | relative_url }})
-- [Greet User]({{ "/pset/day-14/calculator" | relative_url }})
+- [Cafe Order Desk]({{ "/pset/day-14/cafe-order" | relative_url }})
+- [Access Code Gate]({{ "/pset/day-14/access-gate" | relative_url }})
 - [Student Grade Calculator]({{ "/pset/day-14/dom-magic" | relative_url }})
 
 </details>
@@ -104,17 +104,18 @@
 <details markdown="1">
 <summary><strong>Day 15 – JavaScript II</strong></summary>
 
-- [Company Info Viewer]({{ "/pset/day-15/student-object" | relative_url }})
-- [Fruit Manager]({{ "/pset/day-15/array-manager" | relative_url }})
-- [DOM Paragraph Editor]({{ "/pset/day-15/dom-builder" | relative_url }})
+- [Workshop Waitlist]({{ "/pset/day-15/workshop-waitlist" | relative_url }})
+- [Grade Toolkit]({{ "/pset/day-15/grade-toolkit" | relative_url }})
+- [Course Shelf]({{ "/pset/day-15/course-shelf" | relative_url }})
 
 </details>
 
 <details markdown="1">
 <summary><strong>Day 16 – JavaScript III</strong></summary>
 
-- [Quote of the Day]({{ "/pset/day-16/color-changer" | relative_url }})
-- [Mood-Based Greeting App]({{ "/pset/day-16/word-guesser" | relative_url }})
+- [The Empty Page Challenge]({{ "/pset/day-16/empty-page" | relative_url }})
+- [Focus Timer]({{ "/pset/day-16/focus-timer" | relative_url }})
+- [My CS50 Journey Board]({{ "/pset/day-16/journey-board" | relative_url }})
 
 </details>
 
@@ -270,17 +271,17 @@
 <details markdown="1">
 <summary><strong>Day 13 – CSS</strong></summary>
 
-- [Card Layout]({{ "/pset/day-13/style-me" | relative_url }})
-- [Navigation Bar]({{ "/pset/day-13/box-model-card" | relative_url }})
-- [Simple Contact Form]({{ "/pset/day-13/navbar-style" | relative_url }})
+- [Mobile Card]({{ "/pset/day-13/mobile-card" | relative_url }})
+- [Navigation Bar]({{ "/pset/day-13/navbar" | relative_url }})
+- [Contact Form]({{ "/pset/day-13/contact-form" | relative_url }})
 
 </details>
 
 <details markdown="1">
 <summary><strong>Day 14 – JavaScript I</strong></summary>
 
-- [Age Category Checker]({{ "/pset/day-14/js-basics" | relative_url }})
-- [Greet User]({{ "/pset/day-14/calculator" | relative_url }})
+- [Cafe Order Desk]({{ "/pset/day-14/cafe-order" | relative_url }})
+- [Access Code Gate]({{ "/pset/day-14/access-gate" | relative_url }})
 - [Student Grade Calculator]({{ "/pset/day-14/dom-magic" | relative_url }})
 
 </details>
@@ -288,17 +289,18 @@
 <details markdown="1">
 <summary><strong>Day 15 – JavaScript II</strong></summary>
 
-- [Company Info Viewer]({{ "/pset/day-15/student-object" | relative_url }})
-- [Fruit Manager]({{ "/pset/day-15/array-manager" | relative_url }})
-- [DOM Paragraph Editor]({{ "/pset/day-15/dom-builder" | relative_url }})
+- [Workshop Waitlist]({{ "/pset/day-15/workshop-waitlist" | relative_url }})
+- [Grade Toolkit]({{ "/pset/day-15/grade-toolkit" | relative_url }})
+- [Course Shelf]({{ "/pset/day-15/course-shelf" | relative_url }})
 
 </details>
 
 <details markdown="1">
 <summary><strong>Day 16 – JavaScript III</strong></summary>
 
-- [Quote of the Day]({{ "/pset/day-16/color-changer" | relative_url }})
-- [Mood-Based Greeting App]({{ "/pset/day-16/word-guesser" | relative_url }})
+- [The Empty Page Challenge]({{ "/pset/day-16/empty-page" | relative_url }})
+- [Focus Timer]({{ "/pset/day-16/focus-timer" | relative_url }})
+- [My CS50 Journey Board]({{ "/pset/day-16/journey-board" | relative_url }})
 
 </details>
 
